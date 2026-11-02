@@ -35,16 +35,16 @@ Les études de cas détaillées sont sur [felix-lavieville.fr](https://felix-lav
 
 <!-- ATELIER:START -->
 
+- [**Portfolio2026**](https://github.com/TuberculeP/Portfolio2026) `TypeScript` : sans description, et ça restera comme ça
+- [**procrastiner**](https://github.com/TuberculeP/procrastiner) `TypeScript` : Génère un planning de remplissage pour le reste de la journée
 - [**Bloop**](https://github.com/TuberculeP/Bloop) `TypeScript` : sans description, et ça restera comme ça
 - [**everything-clicker**](https://github.com/TuberculeP/everything-clicker) `TypeScript` : sans description, et ça restera comme ça
 - [**express-vue-postgres**](https://github.com/TuberculeP/express-vue-postgres) `TypeScript` : sans description, et ça restera comme ça
 - [**Gradient-API**](https://github.com/TuberculeP/Gradient-API) `JavaScript` : sans description, et ça restera comme ça
 - [**new-portfolio**](https://github.com/TuberculeP/new-portfolio) `TypeScript` : Will this one be shipped ?
 - [**Mes-trucs-r-ccurents**](https://github.com/TuberculeP/Mes-trucs-r-ccurents) `TypeScript` : Un service permettant de centraliser tous les rappels réguliers de mon calendrier (contrôle technique, vidange, pompe de la machine à laver) et cela n'a évidemment pas le moindre lien avec quelconque truc oublié
-- [**tabletop-saas**](https://github.com/TuberculeP/tabletop-saas) `TypeScript` : sans description, et ça restera comme ça
-- [**everything_tierlist_2**](https://github.com/TuberculeP/everything_tierlist_2) `Vue` : sans description, et ça restera comme ça
 
-_Régénéré automatiquement le 26/10/2026._
+_Régénéré automatiquement le 02/11/2026._
 
 <!-- ATELIER:END -->
 
