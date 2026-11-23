@@ -44,7 +44,7 @@ Les études de cas détaillées sont sur [felix-lavieville.fr](https://felix-lav
 - [**new-portfolio**](https://github.com/TuberculeP/new-portfolio) `TypeScript` : Will this one be shipped ?
 - [**Mes-trucs-r-ccurents**](https://github.com/TuberculeP/Mes-trucs-r-ccurents) `TypeScript` : Un service permettant de centraliser tous les rappels réguliers de mon calendrier (contrôle technique, vidange, pompe de la machine à laver) et cela n'a évidemment pas le moindre lien avec quelconque truc oublié
 
-_Régénéré automatiquement le 02/11/2026._
+_Régénéré automatiquement le 23/11/2026._
 
 <!-- ATELIER:END -->
 
