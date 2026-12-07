@@ -44,7 +44,7 @@ Les études de cas détaillées sont sur [felix-lavieville.fr](https://felix-lav
 - [**Gradient-API**](https://github.com/TuberculeP/Gradient-API) `JavaScript` : sans description, et ça restera comme ça
 - [**new-portfolio**](https://github.com/TuberculeP/new-portfolio) `TypeScript` : Will this one be shipped ?
 
-_Régénéré automatiquement le 30/11/2026._
+_Régénéré automatiquement le 07/12/2026._
 
 <!-- ATELIER:END -->
 
